@@ -62,21 +62,12 @@ Durante el Sprint 1 se ampliará la estructura inicial del sistema, abordando ta
 
 | Fecha       | Integrante | Acción realizada | Observaciones |
 |------------|------------|-----------------|---------------|
-| 09/09/2025 |Todo el equipo|Reunion para revisar correciones y acordar acciones para el sprint 1|  Ninguna |
-| 10/09/2025 |Astrada kevin| distribucion de tareas por kanban| Ninguna |
-| 10/09/2025 |Astrada Kevin|realización del index | Ninguna |
-| 10/09/2035 |Alejandro Gariglio|Prototipo de la página en feature-inicio | Ninguna|
-| 10/09/2025 |Fernandez Rubio Dolores|inicio de la tarea asignada y realización de consultas sobre los prodcutos de la pag| Se consulta sobre agregar otros productos aparte del sistema de cuotas|
-| 11/09/2025 |Alejandro Gariglio|Actualizar index.html y form.html| Ninguna |
-| 12/09/2025 |Matías Astrada|Finalicé el formulario del frontend asignado en mi issue.      | Ninguna |
-| 12/09/2025 |Fernandez Rubio Franco | Se inicio la tarea para la creacion del scripsts y tablas      | Ninguna |
-| 13/09/2025 |Fernandez Rubio Dolores|Se mostro el diseño de la pag y se subio al repositorio| Se agrego otra pag de otros productos que ofrece la institución|
-|14/09/2025| Alejandro Gariglio| gestión de usuarios y rool en el backend|ninguna|
-|14/09/2025| Fernandez Rubio Franco | actualizacion de la wiki, readme y se subio al repositorio el scripts MSQL|ninguna|
-| 14/09/2025 |Matias Rodriguez|Realizacion del login y DB en el backend| Ninguna |
-| 15/09/2025 |Fernandez Rubio Dolores| Se subieron cambios de feature/dolores a dev   | Ninguna |
-| 15/09/2025 |Matias Rodriguez| Se subieron cambios de feature-Backend a dev   | Ninguna |
-
+| 02/05/2025 |Gariglio Alejandro| creación del archive en Drive para documentar proyector| Ninguna |
+| 02/05/2025 a 11/05/2026 |Gariglio Alejandro - Fernández Rubio Dolores | Realización de la documentación del proyecto| Ninguna |
+| 06/05/2026 |Todo el equipo|Reunion para revisar correcciones y acordar acciones para el sprint 1|  Ninguna |
+| 07/05/2026 |Todo el equipo|Reunion para Aclarar las dudas sobre las tareas a desarrollar| Ninguna |
+| 11/05/2026 |Fernández Rubio Dolores - Alejandro Gariglio | Después de revisar la documentación se realizó la Wiki | Ninguna |
+| 11/05/2026 |Fernández Rubio Dolores - Alejandro Gariglio | De acuerdo la documentación se actualizo el readme | Ninguna |
 
 ## **Sprint Review**
 
