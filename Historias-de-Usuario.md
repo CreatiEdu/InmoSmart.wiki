@@ -1,6 +1,7 @@
 Historias de Usuario
 
 HU-01 - Búsqueda de inmuebles
+
 Como usuario quiero buscar inmuebles mediante filtros de operación, tipo y características de las viviendas para encontrar propiedades que se ajusten a mis necesidades. 
 Prioridad: Must Have
 Sprint: 1
