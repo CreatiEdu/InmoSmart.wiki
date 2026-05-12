@@ -40,7 +40,6 @@ INMOSMART es una aplicación web que digitaliza y centraliza la gestión de alqu
 - [[Historias-de-Usuario]]
 - [[DER-y-Modelo-Relacional]]
 - [[Scrum]]
-- [[Instalacion]]
 
 
 
