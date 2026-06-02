@@ -2,7 +2,7 @@
 
 
 
-# Sprint 1
+# Sprint 2
 
 Durante el Sprint 2 se continuó con el desarrollo funcional del sistema INMOSMART, incorporando nuevas vistas en el frontend, avanzando en el desarrollo de APIs en el backend y mejorando la organización del proyecto mediante GitHub Projects, Issues y documentación técnica.
 
