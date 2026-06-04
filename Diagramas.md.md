@@ -3,7 +3,8 @@
 ## Estos diagramas representan la estructura lógica del sistema y la base de datos
 * ## Diagrama Entidad-Relación: 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/fdd6474a-2bff-4360-9068-d93b2f61e957" width="900">
+  <img width="1536" height="1024" alt="DER" src="https://github.com/user-attachments/assets/ca63881d-842d-4532-8aa4-fe7fa1a7bfd1" />
+">
 </p>
 
 * ## Modelo relacional:
