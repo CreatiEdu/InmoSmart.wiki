@@ -6,8 +6,8 @@
   <img src="https://github.com/user-attachments/assets/fdd6474a-2bff-4360-9068-d93b2f61e957" width="900">
 </p>
 
-* ## Modelo relacional: 
-<img width="1337" height="715" alt="Modelo_Relacional_v1_dark" src="https://github.com/user-attachments/assets/76697565-52b9-4e44-b5f5-53fd5c93c5f7" />
+* ## Modelo relacional:
+<img width="1332" height="809" alt="Modulo2026 (1)" src="https://github.com/user-attachments/assets/2cde478b-dafd-4446-b620-fc0a677f220c" />
 
 * ## Diagrama de Clases: 
 
