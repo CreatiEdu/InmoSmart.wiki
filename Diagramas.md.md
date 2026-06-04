@@ -2,7 +2,9 @@
 
 ## Estos diagramas representan la estructura lógica del sistema y la base de datos
 * ## Diagrama Entidad-Relación: 
-<img width="1333" height="715" alt="Modelo_Entidad_Relacion_v1" src="https://github.com/user-attachments/assets/fa2ee8ff-b224-4a0d-bd94-267f82195537" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fdd6474a-2bff-4360-9068-d93b2f61e957" width="900">
+</p>
 
 * ## Modelo relacional: 
 <img width="1337" height="715" alt="Modelo_Relacional_v1_dark" src="https://github.com/user-attachments/assets/76697565-52b9-4e44-b5f5-53fd5c93c5f7" />
