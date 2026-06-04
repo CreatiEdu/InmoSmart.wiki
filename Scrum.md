@@ -159,14 +159,24 @@ Participantes: Todo el equipo
 
 | Fecha       | Integrante | Acción realizada | Observaciones |
 |------------|------------|-----------------|---------------|
-| 00/05/2025 |   |   | Ninguna |
-| 00/05/2025 |   |   | Ninguna |
-| 00/05/2026 |   |   | Ninguna|
-| 00/05/2026 |   |   | Ninguna |
-| 00/05/2026 |   |   | Ninguna |
-| 00/05/2026 |   |   | Ninguna |
-| 00/05/2026 |   |   | Ninguna |
-| 00/05/2026 |   |   | Ninguna |
+| 27/05/2025 |Gariglio Alejandro   |Actualización del home   | Ninguna |
+| 28/05/2025 |Gariglio Alejandro   |rutas por defecto y página 404   | Ninguna |
+| 28/05/2025 |Rodríguez Matías   |Búsqueda e implementación del hosting   | Ninguna |
+| 29/05/2026 |Fernández Dolores   |Realización de la página contacto   | Ninguna|
+| 29/05/2026 |Férnandez Dolores   |Formulario de contacto y descripción | Ninguna |
+| 31/05/2026 |Gariglio Alejandro |se agregaron los componentes de casa y venta|
+| 03/06/2026 |Matías Astrada  | Creación de componentes, propiedades, detalles-propiedades, filtros y páginas de alquileres | Ninguna |
+| 01/06/2026 |Rodríguez Matías |Configuraciones del core Django añadidas migraciones y endpoints y de la API REST| Ninguna|
+| 01/06/2026 |Férnandez Dolores| Pruebas y conexiones del formulario de contacto externa| En un futuro se realizará la conexión con la base de datos |
+| 01/06/2026 | Fernández Franco | Creación de la página lotes y terrenos| Ninguna|
+| 01/06/2026 |Farías Michael| Agrega set datos de prueba para MySQL| Ninguna|
+| 02/06/2026 |Fernández Franco | Actualización de la página Lotes y terrenos|
+| 02/06/2026 |Farías Michael | Actualización de la página quienes somos| Ninguna|
+| 02/06/2026 |Gariglio Alejandro | Actualización del footer y del favicon|
+| 02/06/2026 |Todos| Revisión del ABP y poster| Ninguna|
+| 03/06/2026 |Matias Astrada   |Implementación y autenticación de gestión de roles   | Ninguna |
+| 03/06/2026 |Matías Astrada  | Solución de conflicto en rama dev  | Ninguna |
+| 03/06/2026 |Gariglio Alejandro | mejoras responsive y del navbar|
 
 
 
