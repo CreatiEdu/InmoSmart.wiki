@@ -13,6 +13,7 @@
 * ## Diagrama de Clases: 
 
 <p align="center">
-<img width="1020" height="1541" alt="diagram)" src="https://github.com/user-attachments/assets/7f8091ee-87fb-4ff6-acf3-6680afa8ec73" />
+
+  <img src="https://github.com/user-attachments/assets/e8d2d3fe-154c-478f-87d4-0783a40f01e1" width="600" alt="Diagrama de Clases">
 
 </p>
